@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Lamball",
+    "element": "neutral",
+    "image": "https://picsum.photos/400/300?random=1",
+    "tags": ["Commun", "Passif"],
+    "stats": { "hp": 70, "atk": 45, "def": 40, "vit": 30 },
+    "partnerSkill": "Maître Laineux"
+  },
+  {
+    "id": 2,
+    "name": "Foxparks",
+    "element": "fire",
+    "image": "https://picsum.photos/400/300?random=2",
+    "tags": ["Commun"],
+    "stats": { "hp": 60, "atk": 55, "def": 35, "vit": 40 },
+    "partnerSkill": "Flamme Amicale"
+  }
+]
